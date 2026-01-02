@@ -7,6 +7,8 @@ import NotFound from "@/pages/not-found";
 import Dashboard from "@/pages/dashboard";
 import Deposit from "@/pages/deposit";
 import Governance from "@/pages/governance";
+import Performance from "@/pages/performance";
+import Settings from "@/pages/settings";
 
 function Router() {
   return (
@@ -14,6 +16,8 @@ function Router() {
       <Route path="/" component={Dashboard}/>
       <Route path="/deposit" component={Deposit}/>
       <Route path="/governance" component={Governance}/>
+      <Route path="/performance" component={Performance}/>
+      <Route path="/settings" component={Settings}/>
       <Route component={NotFound} />
     </Switch>
   );
